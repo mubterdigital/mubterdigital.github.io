@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "publisher": "Mubter Digital",
+  "updatedAt": "2026-12-10",
+  "games": [
+    {
+      "id": "zinglumi",
+      "packageName": "com.mubterdigital.zinglumi",
+      "name": "Zinglumi",
+      "live": true,
+      "accent": "#8a3fd0",
+      "iconUrl": "https://mubterdigital.github.io/icons/zinglumi_52.png",
+      "storeUrl": "https://play.google.com/store/apps/details?id=com.mubterdigital.zinglumi",
+      "tagline": {
+        "tr": "1.000 bölümde Lumi ile renkli taş eşleştirme macerası!",
+        "en": "Colorful match-3 puzzle adventure across 1,000 levels!"
+      }
+    },
+    {
+      "id": "brickopia",
+      "packageName": "com.mubterdigital.brickopia",
+      "name": "Brickopia",
+      "live": false,
+      "accent": "#e85d3f",
+      "iconUrl": "https://mubterdigital.github.io/icons/brickopia_52.png",
+      "storeUrl": "https://play.google.com/store/apps/details?id=com.mubterdigital.brickopia",
+      "tagline": {
+        "tr": "Renkli blokları yerleştir, satırları temizle, rekor kır!",
+        "en": "Place colorful blocks, clear lines, and beat your best score!"
+      }
+    },
+    {
+      "id": "sirenzy",
+      "packageName": "com.mubterdigital.sirenzy",
+      "name": "Sirenzy",
+      "live": false,
+      "accent": "#228be6",
+      "iconUrl": "https://mubterdigital.github.io/icons/sirenzy_52.png",
+      "storeUrl": "https://play.google.com/store/apps/details?id=com.mubterdigital.sirenzy",
+      "tagline": {
+        "tr": "Derin okyanus dünyasında ritimli aksiyon bulmacası!",
+        "en": "Fast-paced ocean puzzle adventure beneath the waves!"
+      }
+    },
+    {
+      "id": "orbliva",
+      "packageName": "com.mubterdigital.orbliva",
+      "name": "ORBLIVA",
+      "live": false,
+      "accent": "#6741d9",
+      "iconUrl": "https://mubterdigital.github.io/icons/orbliva_52.png",
+      "storeUrl": "https://play.google.com/store/apps/details?id=com.mubterdigital.orbliva",
+      "tagline": {
+        "tr": "Küreleri birleştir, kozmik zincir tepkimeleri başlat!",
+        "en": "Merge glowing orbs and unleash cosmic chain reactions!"
+      }
+    },
+    {
+      "id": "novabloq",
+      "packageName": "com.mubterdigital.novabloq",
+      "name": "NovaBloq",
+      "live": false,
+      "accent": "#0ca678",
+      "iconUrl": "https://mubterdigital.github.io/icons/novabloq_52.png",
+      "storeUrl": "https://play.google.com/store/apps/details?id=com.mubterdigital.novabloq",
+      "tagline": {
+        "tr": "Zekâ dolu yeni nesil blok ve geometri bulmacası!",
+        "en": "Clever next-gen block and geometry puzzle challenge!"
+      }
+    }
+  ]
+}
