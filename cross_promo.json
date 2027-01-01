@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "publisher": "Mubter Digital",
-  "updatedAt": "2026-12-15",
+  "updatedAt": "2027-01-01",
   "games": [
     {
       "id": "zinglumi",
@@ -14,57 +14,58 @@
       "iconUrl": "https://mubterdigital.github.io/icons/zinglumi.png",
       "storeUrl": "https://play.google.com/store/apps/details?id=com.mubterdigital.zinglumi",
       "tagline": {
-        "tr": "1.000 bölümde Lumi ile 3D kristal eşleştirme macerası!",
-        "en": "3D crystal match-3 adventure across 1,000 magical levels!",
-        "de": "3D-Kristall-Match-3-Abenteuer in 1.000 magischen Levels!",
-        "fr": "Aventure Match-3 de cristaux 3D à travers 1 000 niveaux !",
-        "es": "¡Aventura Match-3 de cristales 3D en 1.000 niveles mágicos!",
-        "it": "Avventura Match-3 di cristalli 3D in 1.000 livelli magici!",
-        "pt-BR": "Aventura Match-3 de cristais 3D em 1.000 fases mágicas!",
-        "pt-PT": "Aventura Match-3 de cristais 3D em 1.000 níveis mágicos!",
-        "ru": "3D-приключение «три в ряд» с кристаллами на 1000 уровней!",
-        "ar": "مغامرة مطابقة 3 كريستالات ثلاثية الأبعاد عبر 1000 مستوى!",
-        "fa": "ماجراجویی تطبیق ۳ کریستال سه‌بعدی در ۱۰۰۰ مرحله جادویی!",
-        "he": "הרפתקת התאמת 3 קריסטלים בתלת-ממד ב-1,000 שלבים קסומים!",
-        "ur": "1,000 جادوئی مراحل میں 3D کرسٹل میچ-3 مہم جوئی!",
-        "ja": "1,000ステージの3Dクリスタルマッチ3アドベンチャー！",
-        "ko": "1,000개 스테이지의 3D 크리스탈 매치3 어드벤처!",
-        "zh-CN": "1000个奇幻关卡的3D水晶三消冒险！",
-        "zh-TW": "1000個奇幻關卡的3D水晶三消冒險！",
-        "hi": "1,000 जादुई स्तरों में 3D क्रिस्टल मैच-3 एडवेंचर!",
-        "id": "Petualangan Match-3 kristal 3D di 1.000 level ajaib!",
-        "vi": "Phiêu lưu ghép 3 pha lê 3D qua 1.000 màn chơi kỳ diệu!",
-        "pl": "Przygodowa gra 3D dopasuj-3 z kryształami na 1000 poziomów!",
-        "nl": "3D kristal match-3 avontuur in 1.000 magische levels!",
-        "uk": "3D-пригода «три в ряд» із кристалами на 1000 рівнів!",
-        "az": "1.000 sehrli səviyyədə 3D kristal uyğunlaşdırma macərası!"
+        "tr": "2.000 bölümde Lumi ile 3B kristal eşleştirme ve uçan ada macerası!",
+        "en": "3D crystal match-3 & floating island adventure across 2,000 levels!",
+        "de": "3D-Kristall-Match-3- & Schwebende-Inseln-Abenteuer in 2.000 Levels!",
+        "fr": "Aventure Match-3 de cristaux 3D et d'îles flottantes sur 2 000 niveaux !",
+        "es": "¡Aventura Match-3 de cristales 3D e islas flotantes en 2.000 niveles!",
+        "it": "Avventura Match-3 di cristalli 3D e isole fluttuanti in 2.000 livelli!",
+        "pt-BR": "Aventura Match-3 de cristais 3D e ilhas flutuantes em 2.000 fases!",
+        "pt-PT": "Aventura Match-3 de cristais 3D e ilhas flutuantes em 2.000 níveis!",
+        "ru": "3D-приключение «три в ряд» с кристаллами и островами на 2000 уровней!",
+        "ar": "مغامرة مطابقة الكريستال ثلاثية الأبعاد والجزر الطائرة عبر 2000 مستوى!",
+        "fa": "ماجراجویی تطبیق ۳ کریستال سه‌بعدی و جزایر معلق در ۲۰۰۰ مرحله!",
+        "he": "הרפתקת התאמת 3 קריסטלים בתלת-ממד ואיים מרחפים ב-2,000 שלבים!",
+        "ur": "2,000 مراحل میں 3D کرسٹل میچ-3 اور تیرتے جزیروں کی مہم!",
+        "ja": "2,000ステージの3Dクリスタルマッチ3＆浮遊島アドベンチャー！",
+        "ko": "2,000개 스테이지의 3D 크리스탈 매치3 & 하늘섬 어드벤처!",
+        "zh-CN": "2000道关卡的3D水晶三消与浮空岛冒险！",
+        "zh-TW": "2000道關卡的3D水晶三消與浮空島冒險！",
+        "hi": "2,000 स्तरों में 3D क्रिस्टल मैच-3 और उड़ते द्वीपों का रोमांच!",
+        "id": "Petualangan Match-3 kristal 3D & pulau melayang di 2.000 level!",
+        "vi": "Phiêu lưu ghép 3 pha lê 3D & đảo bay qua 2.000 màn chơi!",
+        "pl": "Przygodowa gra 3D dopasuj-3 z kryształami i wyspami na 2000 poziomów!",
+        "nl": "3D kristal match-3 & zwevende eilanden avontuur in 2.000 levels!",
+        "uk": "3D-пригода «три в ряд» із кристалами та островами на 2000 рівнів!",
+        "az": "2.000 səviyyədə 3D kristal uyğunlaşdırma və üzən adalar macərası!"
       },
       "taglines": {
-        "tr": "1.000 bölümde Lumi ile 3D kristal eşleştirme macerası!",
-        "en": "3D crystal match-3 adventure across 1,000 magical levels!",
-        "de": "3D-Kristall-Match-3-Abenteuer in 1.000 magischen Levels!",
-        "fr": "Aventure Match-3 de cristaux 3D à travers 1 000 niveaux !",
-        "es": "¡Aventura Match-3 de cristales 3D en 1.000 niveles mágicos!",
-        "it": "Avventura Match-3 di cristalli 3D in 1.000 livelli magici!",
-        "pt-BR": "Aventura Match-3 de cristais 3D em 1.000 fases mágicas!",
-        "pt-PT": "Aventura Match-3 de cristais 3D em 1.000 níveis mágicos!",
-        "ru": "3D-приключение «три в ряд» с кристаллами на 1000 уровней!",
-        "ar": "مغامرة مطابقة 3 كريستالات ثلاثية الأبعاد عبر 1000 مستوى!",
-        "fa": "ماجراجویی تطبیق ۳ کریستال سه‌بعدی در ۱۰۰۰ مرحله جادویی!",
-        "he": "הרפתקת התאמת 3 קריסטלים בתלת-ממד ב-1,000 שלבים קסומים!",
-        "ur": "1,000 جادوئی مراحل میں 3D کرسٹل میچ-3 مہم جوئی!",
-        "ja": "1,000ステージの3Dクリスタルマッチ3アドベンチャー！",
-        "ko": "1,000개 스테이지의 3D 크리스탈 매치3 어드벤처!",
-        "zh-CN": "1000个奇幻关卡的3D水晶三消冒险！",
-        "zh-TW": "1000個奇幻關卡的3D水晶三消冒險！",
-        "hi": "1,000 जादुई स्तरों में 3D क्रिस्टल मैच-3 एडवेंचर!",
-        "id": "Petualangan Match-3 kristal 3D di 1.000 level ajaib!",
-        "vi": "Phiêu lưu ghép 3 pha lê 3D qua 1.000 màn chơi kỳ diệu!",
-        "pl": "Przygodowa gra 3D dopasuj-3 z kryształami na 1000 poziomów!",
-        "nl": "3D kristal match-3 avontuur in 1.000 magische levels!",
-        "uk": "3D-пригода «три в ряд» із кристалами на 1000 рівнів!",
-        "az": "1.000 sehrli səviyyədə 3D kristal uyğunlaşdırma macərası!"
-      }
+        "tr": "2.000 bölümde Lumi ile 3B kristal eşleştirme ve uçan ada macerası!",
+        "en": "3D crystal match-3 & floating island adventure across 2,000 levels!",
+        "de": "3D-Kristall-Match-3- & Schwebende-Inseln-Abenteuer in 2.000 Levels!",
+        "fr": "Aventure Match-3 de cristaux 3D et d'îles flottantes sur 2 000 niveaux !",
+        "es": "¡Aventura Match-3 de cristales 3D e islas flotantes en 2.000 niveles!",
+        "it": "Avventura Match-3 di cristalli 3D e isole fluttuanti in 2.000 livelli!",
+        "pt-BR": "Aventura Match-3 de cristais 3D e ilhas flutuantes em 2.000 fases!",
+        "pt-PT": "Aventura Match-3 de cristais 3D e ilhas flutuantes em 2.000 níveis!",
+        "ru": "3D-приключение «три в ряд» с кристаллами и островами на 2000 уровней!",
+        "ar": "مغامرة مطابقة الكريستال ثلاثية الأبعاد والجزر الطائرة عبر 2000 مستوى!",
+        "fa": "ماجراجویی تطبیق ۳ کریستال سه‌بعدی و جزایر معلق در ۲۰۰۰ مرحله!",
+        "he": "הרפתקת התאמת 3 קריסטלים בתלת-ממד ואיים מרחפים ב-2,000 שלבים!",
+        "ur": "2,000 مراحل میں 3D کرسٹل میچ-3 اور تیرتے جزیروں کی مہم!",
+        "ja": "2,000ステージの3Dクリスタルマッチ3＆浮遊島アドベンチャー！",
+        "ko": "2,000개 스테이지의 3D 크리스탈 매치3 & 하늘섬 어드벤처!",
+        "zh-CN": "2000道关卡的3D水晶三消与浮空岛冒险！",
+        "zh-TW": "2000道關卡的3D水晶三消與浮空島冒險！",
+        "hi": "2,000 स्तरों में 3D क्रिस्टल मैच-3 और उड़ते द्वीपों का रोमांच!",
+        "id": "Petualangan Match-3 kristal 3D & pulau melayang di 2.000 level!",
+        "vi": "Phiêu lưu ghép 3 pha lê 3D & đảo bay qua 2.000 màn chơi!",
+        "pl": "Przygodowa gra 3D dopasuj-3 z kryształami i wyspami na 2000 poziomów!",
+        "nl": "3D kristal match-3 & zwevende eilanden avontuur in 2.000 levels!",
+        "uk": "3D-пригода «три в ряд» із кристалами та островами на 2000 рівнів!",
+        "az": "2.000 səviyyədə 3D kristal uyğunlaşdırma və üzən adalar macərası!"
+      },
+      "iconVersion": 2
     },
     {
       "id": "brickopia",
@@ -127,7 +128,8 @@
         "nl": "Plaats kleurrijke 3D-blokken en bouw je droomstad!",
         "uk": "Розміщуйте яскраві 3D-блоки та будуйте місто мрії!",
         "az": "Rəngli 3D blokları yerləşdir və xəyalındakı şəhəri qur!"
-      }
+      },
+      "iconVersion": 2
     },
     {
       "id": "orbliva",
@@ -190,7 +192,8 @@
         "nl": "3D zwevende eilanden & waterpijp-puzzelavontuur!",
         "uk": "3D-головоломка з летючими островами та водяними трубами!",
         "az": "3D üzən adalar və su borusu tapmaca macərası!"
-      }
+      },
+      "iconVersion": 2
     },
     {
       "id": "novabloq",
@@ -253,7 +256,8 @@
         "nl": "Verover kosmische planeten met strategische 3D-blokpuzzels!",
         "uk": "Підкорюйте космічні планети у стратегічній 3D-головоломці!",
         "az": "Strateji 3D blok tapmacası ilə kosmik planetləri fəth et!"
-      }
+      },
+      "iconVersion": 2
     },
     {
       "id": "sirenzy",
@@ -316,7 +320,9 @@
         "nl": "3D verkeers- & noodhulp-rijavontuur!",
         "uk": "3D-пригода водіння та екстреного порятунку в міському трафіку!",
         "az": "3D trafik və təcili xilasetmə sürüş macərası!"
-      }
+      },
+      "iconVersion": 2
     }
-  ]
+  ],
+  "iconVersion": 2
 }

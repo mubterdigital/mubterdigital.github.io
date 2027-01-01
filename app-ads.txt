@@ -1,7 +1,6 @@
 google.com, pub-3785365973739821, DIRECT, f08c47fec0942fa0
 vungle.com, 6b2ec091ae82ffc7c305aedc, DIRECT, c107d686becd2d77
 liftoff.ai, 6b2ec091ae82ffc7c305aedc, DIRECT, c107d686becd2d77
-facebook.com, 1157856400399999, DIRECT, c3e20eee3f780d68
 openx.com, 565175463, RESELLER, 6a698e2ec38604c6
 smaato.com, 1100059563, RESELLER, 07bcf65f187117b4
 nativo.com, 5958, RESELLER, 59521ca7cc5e9fee

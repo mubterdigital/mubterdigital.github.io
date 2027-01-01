@@ -1,30 +1,111 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="tr">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Kullanım Koşulları — Brickopia | Mubter Digital</title>
-<style>body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:780px;margin:0 auto;padding:28px 18px 56px;background:#F4FAFF;color:#0A0E17;line-height:1.65}
-header{background:linear-gradient(135deg,#FFE885,#F5B82E);border:2px solid #D97706;border-radius:18px;padding:20px 22px;margin-bottom:24px;color:#1E1000}
-h1{margin:0 0 6px;font-size:26px}h2{margin:24px 0 8px;font-size:19px;color:#0F2952}
-section{background:#FFFFFF;border:1.5px solid #CBDDF5;border-radius:16px;padding:18px 20px;margin-bottom:16px}
-a{color:#1D4ED8;font-weight:700}footer{margin-top:28px;font-size:13px;color:#334155;text-align:center}</style>
+<title>Brickopia | Mubter Digital</title>
+<meta name="robots" content="index,follow">
+<style>
+  :root{--bg1:#f7fbff;--bg2:#edf4fc;--card:#ffffff;--ink:#0f172a;--muted:#475569;--line:#dbe5f0;--accent:#EA580C;--soft:#eff6ff;--ok:#15803d;--okbg:#dcfce7}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Noto Sans',Arial,sans-serif;background:linear-gradient(180deg,var(--bg1) 0%,var(--bg2) 100%);color:var(--ink);line-height:1.68;padding:24px 16px 48px}
+  .wrap{max-width:880px;margin:0 auto}
+  .topbar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;margin-bottom:18px;padding:14px 18px;background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:0 8px 24px rgba(15,23,42,.05)}
+  .brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink)}
+  .brand img{width:46px;height:46px;border-radius:12px;box-shadow:0 4px 10px rgba(15,23,42,.12)}
+  .brand-title{font-weight:800;font-size:18px;line-height:1.2}
+  .brand-sub{font-size:12px;color:var(--muted)}
+  nav{display:flex;flex-wrap:wrap;gap:8px}
+  nav a{padding:7px 12px;border-radius:10px;background:#f1f5f9;color:#1e293b;text-decoration:none;font-size:13px;font-weight:600;border:1px solid transparent;transition:all .15s}
+  nav a:hover{background:#e2e8f0}
+  nav a.active{background:var(--accent);color:#fff}
+  nav a.lang{background:#fff7ed;color:#9a3412;border-color:#fed7aa}
+  .doc{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:30px 28px;box-shadow:0 12px 32px rgba(15,23,42,.06)}
+  h1{margin:0 0 8px;font-size:28px;line-height:1.25;color:var(--ink)}
+  .meta{font-size:13.5px;color:var(--muted);padding:12px 16px;background:#f8fafc;border:1px solid var(--line);border-radius:12px;margin:14px 0 24px}
+  .meta strong{color:var(--ink)}
+  .pill{display:inline-block;padding:3px 10px;border-radius:999px;font-size:12px;font-weight:700;background:var(--okbg);color:var(--ok);margin-right:6px}
+  h2{margin:26px 0 10px;font-size:18px;color:var(--ink);padding-bottom:6px;border-bottom:2px solid #e2e8f0}
+  p{margin:8px 0 12px;color:#1e293b}
+  ul,ol{margin:6px 0 14px;padding-left:22px;color:#1e293b}
+  li{margin:6px 0}
+  code{background:#f1f5f9;padding:2px 6px;border-radius:6px;font-size:13px;color:#0f172a}
+  table{width:100%;border-collapse:collapse;margin:12px 0 18px;font-size:14px}
+  th,td{border:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top}
+  th{background:#f8fafc;font-weight:700}
+  .box{padding:14px 16px;border-radius:14px;background:#f0fdf4;border:1px solid #bbf7d0;margin:14px 0}
+  .warn{padding:14px 16px;border-radius:14px;background:#fffbeb;border:1px solid #fde68a;margin:14px 0}
+  a{color:var(--accent)}
+  footer{text-align:center;margin-top:26px;font-size:13px;color:var(--muted)}
+  footer a{color:var(--muted);text-decoration:underline;margin:0 6px}
+  @media (max-width:600px){.doc{padding:20px 16px} h1{font-size:23px}}
+</style>
 </head>
 <body>
-<header>
-  <h1>Kullanım Koşulları — Brickopia</h1>
-  <div>Mubter Digital · Mustafa Terzi · Ankara, Türkiye · Android / Google Play</div>
-</header>
+<div class="wrap">
+  <div class="topbar">
+    <a class="brand" href="index.html">
+      <img src="icon-512.png" alt="Brickopia">
+      <div>
+        <div class="brand-title">Brickopia</div>
+        <div class="brand-sub">Kullanım Koşulları</div>
+      </div>
+    </a>
+    <nav>
+      <a class="" href="index.html">Ana Sayfa</a>
+      <a class="" href="gizlilik.html">Gizlilik</a>
+      <a class="active" href="kosullar.html">Koşullar</a>
+      <a class="" href="veri-silme.html">Veri Silme</a>
+      <a class="" href="destek.html">Destek</a>
+      <a class="lang" href="terms-of-service.html">English</a>
+    </nav>
+  </div>
+  <main class="doc">
+    <h1>Kullanım Koşulları — Brickopia</h1>
+    <div class="meta">
+      <strong>Yürürlük Tarihi:</strong> 1 Ocak 2027 · <strong>Yayıncı:</strong> Mustafa Terzi — Mubter Digital<br>
+      <strong>Konum:</strong> Gölbaşı / Ankara, Türkiye · <strong>İletişim:</strong> <a href="mailto:mubterdigital@gmail.com">mubterdigital@gmail.com</a><br>
+      <strong>Kapsam:</strong> <code>com.mubterdigital.brickopia</code> (Android / Google Play)
+    </div>
 
-<section><h2>1. Kabul ve Kapsam</h2>
-<p>Brickopia (<code>com.mubterdigital.brickopia</code>) uygulamasını Google Play üzerinden indirerek <strong>Mustafa Terzi — Mubter Digital</strong> (Ankara, Türkiye) tarafından sunulan bu Kullanım Koşullarını kabul etmiş sayılırsınız.</p></section>
-<section><h2>2. Adil Oyun ve Lisans</h2>
-<p>Uygulama kişisel ve ticari olmayan eğlence amaçlı lisanslanır. Hile, değiştirilmiş APK, uygunsuz takma ad veya Cloudflare Canlı Haftalık Lig (<code>mubter-league.mubter-league-server.workers.dev</code>) sıralamalarını manipüle etme girişimleri yasaktır ve puan silinmesine yol açabilir.</p></section>
-<section><h2>3. Dijital Öğeler ve Satın Almalar</h2>
-<p>Altın, Güçlendirici, Sezon Bileti ve Reklamları Kaldır paketleri yalnızca oyun içi dijital içeriklerdir ve gerçek para karşılığı yoktur. Tüm faturalandırma, iade ve geri yükleme işlemleri Google Play kurallarına tabidir.</p></section>
-<section><h2>4. Yetkili Hukuk ve İletişim</h2>
-<p>Bu koşullar Türkiye Cumhuriyeti kanunlarına tabidir (Ankara mahkemeleri yetkilidir). Destek: <a href="mailto:mubterdigital@gmail.com">mubterdigital@gmail.com</a>.</p></section>
+    <h2>1. Kabul ve Sınırlı Kullanım Lisansı</h2>
+    <p>Google Play üzerinden Android cihazınıza <strong>Brickopia</strong> uygulamasını indirerek, kurarak veya oynayarak işbu Kullanım Koşullarını ve <a href="gizlilik.html">Gizlilik Politikamızı</a> kabul etmiş olursunuz. <strong>Mustafa Terzi (Mubter Digital)</strong>, oyunu yalnızca kişisel ve ticari olmayan eğlence amacıyla kullanmanız için münhasır olmayan, devredilemez ve geri alınabilir bir kullanım lisansı verir.</p>
 
-<footer>© 2026 Mubter Digital · Mustafa Terzi · Ankara, Türkiye · <a href="mailto:mubterdigital@gmail.com">mubterdigital@gmail.com</a></footer>
+    <h2>2. Yaş Uygunluğu ve Veli Denetimi</h2>
+    <p>Brickopia, ilk açılışta tarafsız Yaş Kapısı sunan aile dostu bir oyundur. Bulunduğunuz ülkede reşit değilseniz bu koşulları ebeveyniniz veya yasal vasinizle birlikte inceleyin. Uygulama içi satın alımlar yalnızca yetişkinler tarafından veya Google Play ebeveyn denetimi onaylı olarak yapılmalıdır.</p>
+
+    <h2>3. Sanal Öğeler ve Google Play Satın Alımları</h2>
+    <p>İsteğe bağlı dijital içerikler — Altın, Elmas, Güçlendiriciler, Kurucu Mimar Paketi, VIP ve Reklamsız Paket, Altın Hazine Küpü, Sezon Bileti, Reklam Atla Biletleri ve Sınırsız Can paketleri — yalnızca oyun içinde kullanılabilen sanal öğelerdir; <strong>gerçek para karşılığı yoktur</strong>, nakde çevrilemez, satılamaz veya başka hesaplara devredilemez.</p>
+    <ul>
+      <li><strong>Ödeme ve İadeler:</strong> Tüm tahsilat, iptal ve iade talepleri yalnızca <strong>Google Play Faturalandırma</strong> altyapısı ve Google Play iade politikaları çerçevesinde yönetilir.</li>
+      <li><strong>Satın Alımları Geri Yükleme:</strong> Kalıcı haklarınız (VIP / Reklamsız veya Başlangıç Paketi gibi) aynı Google hesabıyla dilediğiniz zaman <em>Ayarlar → Satın Alımları Geri Yükle</em> üzerinden geri alınabilir.</li>
+    </ul>
+
+    <h2>4. Gönüllü Ödüllü Reklamlar ve Çevrimdışı Oynanış</h2>
+    <p>Brickopia, çevrimdışı öncelikli çalışır ve <strong>sıfır zorunlu geçiş veya banner reklam</strong> içerir. Ödüllü video reklamlarını izlemek tamamen isteğe bağlıdır ve internet bağlantısı gerektirir.</p>
+
+    <h2>5. Adil Oyun, Hile Yasağı ve Çevrimiçi Kurallar</h2>
+    <p>İsteğe bağlı çevrimiçi özellikler (Canlı Haftalık Lig, 50 Kişilik Takımlar ve Bulut Kayıt Aktarım Kodu) <strong>sıfır bot ve adil oyun</strong> ilkesiyle işletilir. Kullanıcılar:</p>
+    <ul>
+      <li>APK/AAB paketlerini veya oyun dosyalarını değiştiremez, tersine mühendislik yapamaz veya izinsiz dağıtamaz;</li>
+      <li>Hile yazılımı, otomasyon botu, bellek düzenleyici veya cihaz saati manipülasyonu kullanamaz;</li>
+      <li>Lig veya takımlarda hakaret, nefret söylemi veya kişisel bilgi içeren takma adlar kullanamaz.</li>
+    </ul>
+    <p>Adil oyunu korumak amacıyla hileli skorlar veya uygunsuz takma adlar sıralamadan kaldırılabilir. Yerel ve sunucu verilerinizi dilediğiniz an <strong>Ayarlar (⚙️) → Gizlilik ve Rıza → Verilerimi Sil</strong> üzerinden silebilirsiniz.</p>
+
+    <h2>6. Fikri Mülkiyet Hakları</h2>
+    <p>Tüm marka adları, karakterler, 3B görseller, arayüz tasarımları, 1.000 el yapımı 3B kristal blok bulmaca bölümü ve 10 güneşli Akdeniz şehri ve yazılım kodları <strong>Mubter Digital (Mustafa Terzi)</strong>'ye aittir veya geçerli telifsiz / CC0 lisanslarla kullanılmaktadır.</p>
+
+    <h2>7. Güncellemeler ve Sorumluluk Sınırı</h2>
+    <p>Brickopia düzenli güncellemeler ve denge iyileştirmeleriyle geliştirilebilir. Geçerli hukukun izin verdiği ölçüde oyun "olduğu gibi" sunulur ve dolaylı zararlardan sorumluluk kabul edilmez; bu madde 6502 sayılı Tüketicinin Korunması Hakkında Kanun ve ülkenizdeki emredici tüketici haklarınızı kısıtlamaz.</p>
+
+    <h2>8. Yetkili Hukuk ve İletişim</h2>
+    <p>İşbu Kullanım Koşulları <strong>Türkiye Cumhuriyeti kanunlarına</strong> tabidir (Ankara mahkemeleri yetkilidir). Soru ve bildirimleriniz için: <strong>Mustafa Terzi — Mubter Digital</strong> (Gölbaşı / Ankara, Türkiye) · <a href="mailto:mubterdigital@gmail.com">mubterdigital@gmail.com</a>.</p>
+
+  </main>
+  <footer>
+    <a href="../index.html">Mubter Digital</a> · © 2027 Mubter Digital · Geliştirici / Veri Sorumlusu: <strong>Mustafa Terzi</strong> · Gölbaşı / Ankara, Türkiye · <a href="mailto:mubterdigital@gmail.com">mubterdigital@gmail.com</a>
+  </footer>
+</div>
 </body>
 </html>
